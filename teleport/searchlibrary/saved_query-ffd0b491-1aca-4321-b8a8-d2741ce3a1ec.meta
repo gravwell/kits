@@ -1,0 +1,12 @@
+{
+	"ID": "saved_query-ffd0b491-1aca-4321-b8a8-d2741ce3a1ec",
+	"Name": "Teleport - Top Users by Activity [Chart]",
+	"Description": "Teleport users generating the most audit events.",
+	"Labels": [
+		"audit",
+		"stats",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

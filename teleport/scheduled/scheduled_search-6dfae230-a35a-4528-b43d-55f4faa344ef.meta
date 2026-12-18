@@ -1,0 +1,18 @@
+{
+	"Name": "Teleport - Lock Created",
+	"Description": "Detects creation of Teleport locks, which block users, roles, or nodes from accessing the cluster. Locks are a legitimate administrative response tool, but an unexpected lock can indicate an attacker disrupting administrator access.",
+	"Labels": [
+		"T1531",
+		"audit",
+		"detection",
+		"impact",
+		"teleport"
+	],
+	"Schedule": "42 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-a7274a7c-3aae-4ff4-984a-8c20eb9caef1"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-6dfae230-a35a-4528-b43d-55f4faa344ef"
+}

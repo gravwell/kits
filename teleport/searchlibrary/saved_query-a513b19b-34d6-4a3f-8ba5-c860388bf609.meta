@@ -1,0 +1,14 @@
+{
+	"ID": "saved_query-a513b19b-34d6-4a3f-8ba5-c860388bf609",
+	"Name": "Teleport - User Created",
+	"Description": "Detects creation of Teleport users. An attacker with administrative access may create a user as a persistence mechanism.",
+	"Labels": [
+		"T1136",
+		"audit",
+		"detection",
+		"persistence",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

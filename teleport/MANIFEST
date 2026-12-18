@@ -2,266 +2,1003 @@
 	"ID": "io.gravwell.teleport",
 	"Name": "Teleport",
 	"Desc": "Provides tools, utilities, and detections to enable use of Teleport audit logs.",
-	"Readme": "This kit is designed to provide an out-of-the-box experience for working with Teleport audit logs.\n\nAn integration guide is available on [this documentation page](https://docs.gravwell.io/integrations/application/teleport.html).\n\nTeleport records an audit event for every cluster action: logins, interactive sessions, remote command execution, file transfers, and administrative changes to users, roles, and tokens. Each event is a single JSON object.\n\nThis kit expects Teleport audit events to be ingested into the teleport-audit tag. On self-hosted clusters the audit log is written as JSON lines under /var/lib/teleport/log/&lt;uuid&gt;/, which the Gravwell File Follower can watch directly; the Teleport Event Handler can also forward events. See the [Teleport audit log reference](https://goteleport.com/docs/reference/deployment/monitoring/audit/) for details.\n\nThis kit provides the following utilities:\n\n- Queries\n    - Detections\n    - Stats\n- Scheduled Searches\n- Dashboards\n- Actionables\n- Templates\n- Macros\n- Autoextractors\n\nRefer to the Kit Overview playbook for more detail on these components.\n\n**Note:** If your tag differs from the default, update both the kit's configuration macro *and* the Tag binding on the teleport-audit autoextractor (Extractors page). The kit's queries reference fields through the autoextractor, so if it is not bound to your tag, no fields will be extracted and the queries will return empty results.\n\n## Changelog\n**v1: Initial Release**\n",
+	"Readme": "",
 	"Version": 1,
 	"MinVersion": {
-		"Major": 5,
-		"Minor": 4,
+		"Major": 6,
+		"Minor": 0,
 		"Point": 0
 	},
 	"MaxVersion": {
-		"Major": 5,
-		"Minor": 99,
-		"Point": 99
+		"Major": 0,
+		"Minor": 0,
+		"Point": 0
 	},
-	"Icon": "e86781a4-1278-44da-96cb-10b0ef0bb7f6",
-	"Banner": "7277d16a-c21a-4097-9580-b87b5d22f473",
-	"Cover": "6b82ffae-7a63-4be9-9ad3-dc0a5ac2b924",
+	"Icon": "file-e86781a4-1278-44da-96cb-10b0ef0bb7f6",
+	"Banner": "file-7277d16a-c21a-4097-9580-b87b5d22f473",
+	"Cover": "file-6b82ffae-7a63-4be9-9ad3-dc0a5ac2b924",
 	"Items": [
 		{
 			"Name": "BSD 2-Clause",
-			"Type": 10,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "03a1b769-5f70-4460-9d99-48763d9d6834",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "0f2a42b2-dad7-49f2-b7a0-28eeec606edc",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "df4f8753-effa-4b15-a2d8-53484fe420a8",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "2647f7b5-4ea3-49ea-85c1-b5e190786cc6",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "64c0551e-4a47-46a6-9ec3-d8d53c9dc79c",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "8da5da8e-047c-47d2-9d37-a5d96169e153",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "6dfae230-a35a-4528-b43d-55f4faa344ef",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "37e8a15c-0653-4fd4-bc73-caab2de222b4",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "aa2ad0fc-748c-41e6-973d-b50e4c981521",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "0c6aa87a-2d97-4fb8-b9e6-b887d89029bc",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "d5e59cea-e664-474b-b2c8-d65156e1da41",
-			"Type": 2,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Description": "",
+			"Type": "license",
+			"ID": "8f486d18-8eca-5963-b676-8f8aad7d6989",
+			"Hash": "bcf04ead7c4060a4088fd5f1e0c328e9c9ea32531f3b853e00210dd86ec7e3bb",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "BSD 2-Clause License\n\nCopyright (c) 2026, Gravwell Inc\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
 			"Name": "TELEPORT_AUDIT",
-			"Type": 8,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Description": "Tag for Teleport audit logs",
+			"Type": "macro",
+			"ID": "macro-9cf7281b-3cff-5fe6-8b83-02a4cbbcb8c8",
+			"Hash": "6140996145ba97d5ab2d0c136651a622ade0baf0a1cf82e68ebcb1d6ee750c61",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "ee2c7ea2-506f-4817-ae87-f138b572a6d2",
-			"Type": 3,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Audit Events Over Time [Chart]",
+			"Description": "Chart of Teleport audit events over time, keyed by event type (user.login, session.start, exec, and so on).",
+			"Type": "saved_query",
+			"ID": "saved_query-7aaace86-543d-498f-bb23-c0c8910939cf",
+			"Hash": "4904d9b79ad05d55b0e63821d16ad1a31c4756aa28f29bee119efd4f1a9b3ef4",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "c48726dc-9aa9-416b-bd77-f8c9caa1432f",
-			"Type": 3,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Events by Type [Chart]",
+			"Description": "Distribution of Teleport audit events by event type.",
+			"Type": "saved_query",
+			"ID": "saved_query-73a60129-4414-40d7-9662-1aaac1d48649",
+			"Hash": "d50c8bc60d8a6b387d4bacf14dc0a4dfa38d0228f1d1d735a9b9ec7c6e726b5a",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "fbb4f5c3-d955-42b6-a4d3-dddc9621b477",
-			"Type": 3,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Top Users by Activity [Chart]",
+			"Description": "Teleport users generating the most audit events.",
+			"Type": "saved_query",
+			"ID": "saved_query-ffd0b491-1aca-4321-b8a8-d2741ce3a1ec",
+			"Hash": "517c181ccbee4af45b76eda32c37521e2f8253c3ce1cc27d414d941b20888031",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "bd840f46-7838-4749-be3d-a241eb240e23",
-			"Type": 6,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Logins Over Time by Result [Chart]",
+			"Description": "Chart of Teleport login events over time, keyed by whether the login succeeded.",
+			"Type": "saved_query",
+			"ID": "saved_query-b38fc925-4007-44a5-b08a-3f89c8db3cae",
+			"Hash": "c0f6878826c650ed5fc30c3f01870d5534e7ff4eec8bcd3f7a46586f78ad3051",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "9478a7d9-72a5-4043-9e67-2e81de2a6011",
-			"Type": 6,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Failed Logins Over Time [Chart]",
+			"Description": "Chart of failed Teleport login attempts over time.",
+			"Type": "saved_query",
+			"ID": "saved_query-e7b15b08-ee17-41cb-b75a-1fd659aea60b",
+			"Hash": "20b8ac8c70b085e1b8ed0da4174288d6f801949e4b9ed285e138650e5df4d724",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "7571c5e0-8136-48e8-b01b-d4a184198b0f",
-			"Type": 6,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Session Starts Over Time [Chart]",
+			"Description": "Chart of interactive Teleport sessions started over time.",
+			"Type": "saved_query",
+			"ID": "saved_query-e673b0a7-bd29-4fea-9237-e0e2db538930",
+			"Hash": "28cdafbeffd8aabee9a764a0773426c7d9ea32eba11dd72022e753982736f878",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "e06954b4-0dc1-4af8-bfbb-45dc6f0b849a",
-			"Type": 6,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Top Servers by Session Count [Chart]",
+			"Description": "Servers with the most Teleport sessions started against them.",
+			"Type": "saved_query",
+			"ID": "saved_query-53a8a3a8-6159-40e8-8f10-17ada0ca1db6",
+			"Hash": "188d98c15c733990dcfbec71b3bb4450fbf313fbedeff61347015a16e8061de8",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "9059e0b1-3414-4880-82cc-36d3c863792f",
-			"Type": 5,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Recent Remote Commands",
+			"Description": "Table of recent remote commands executed through Teleport (exec events), including the OS login used and the command exit code.",
+			"Type": "saved_query",
+			"ID": "saved_query-01dc3c64-e387-4b5e-b838-6c2a94544477",
+			"Hash": "a54df42a6039c221768b1c836376abf83254f52c27dec3dccb11136a7a6982fb",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "ff53ea90-15f6-4468-9d4b-e0c2c397c2a1",
-			"Type": 5,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Recent File Transfers",
+			"Description": "Table of recent file transfers through Teleport (scp and sftp events), including the transfer direction or operation and the file path.",
+			"Type": "saved_query",
+			"ID": "saved_query-7a151f89-1761-43e5-93a5-2770afa1af15",
+			"Hash": "81f8c94a1dc548a09b135637504072037e7ea29337868e366eaae26ba28bf902",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "7aaace86-543d-498f-bb23-c0c8910939cf",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Recent Audit Events",
+			"Description": "Table of recent Teleport audit events: event type and code, the Teleport user and OS login involved, and the remote client address.",
+			"Type": "saved_query",
+			"ID": "saved_query-b6e143bc-5f31-4d57-bfbe-812384a463fd",
+			"Hash": "01445f796ca857017b4e50f44be05770a13aa7a89b74770251362f18b182728d",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "73a60129-4414-40d7-9662-1aaac1d48649",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Spike in Failed Logins by User",
+			"Description": "Detects more than 5 failed Teleport login attempts for a single user in a 10 minute window, which can indicate password guessing or credential stuffing against the Teleport proxy. Adjust the threshold to fit your environment.",
+			"Type": "saved_query",
+			"ID": "saved_query-0a727ccf-b909-44f3-9709-dddaaccb5cfb",
+			"Hash": "f581ad62e5595ffb8c85b1bda20537a2332fd061284bf444be4b51d056a941d8",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "ffd0b491-1aca-4321-b8a8-d2741ce3a1ec",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Successful Logins from Multiple IPs",
+			"Description": "Detects a user successfully logging in to Teleport from more than 3 distinct remote IP addresses within an hour, which can indicate a compromised account or shared credentials. The addr.remote field is an ip:port pair, so the ephemeral client port is stripped before counting distinct addresses. Adjust the threshold to fit your environment.",
+			"Type": "saved_query",
+			"ID": "saved_query-852dba48-182f-4938-adae-a47c9f2795ad",
+			"Hash": "652e11528fd587ed5cfc3a6c31f69610d1e2658f1894f139d572b960e519d278",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "b38fc925-4007-44a5-b08a-3f89c8db3cae",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - User Created",
+			"Description": "Detects creation of Teleport users. An attacker with administrative access may create a user as a persistence mechanism.",
+			"Type": "saved_query",
+			"ID": "saved_query-a513b19b-34d6-4a3f-8ba5-c860388bf609",
+			"Hash": "771e42e21576ccaa6af7cf903b07bffa83490dc6691dfaf947c500bdd26fbe89",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "e7b15b08-ee17-41cb-b75a-1fd659aea60b",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - User Deleted",
+			"Description": "Detects deletion of Teleport users. Attackers may delete accounts to remove access or cover their tracks.",
+			"Type": "saved_query",
+			"ID": "saved_query-909da95a-22f3-48d5-ac77-1012f8ecf4b4",
+			"Hash": "bbd9893e4405443afb6753ae3f9b82e2c1669fe7421bc0e7ff2158ea7d67f39e",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "e673b0a7-bd29-4fea-9237-e0e2db538930",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Role Created, Modified, or Deleted",
+			"Description": "Detects creation, modification, or deletion of Teleport roles. Role changes alter what users can access and are a common privilege escalation path.",
+			"Type": "saved_query",
+			"ID": "saved_query-b760ccd2-f9c5-4a94-9d6d-395dfb7ee528",
+			"Hash": "9f53607c33448deeb9b817f567a46b63c0f702bb0e862baf201eeedf08415031",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "53a8a3a8-6159-40e8-8f10-17ada0ca1db6",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Join Token Created",
+			"Description": "Detects creation of Teleport join tokens. A join token allows new nodes, proxies, or other services to register with the cluster; an unexpected token can allow an attacker to add a rogue node.",
+			"Type": "saved_query",
+			"ID": "saved_query-b043883c-e2f3-4ec8-a01d-01fa9457c9e5",
+			"Hash": "ca2b8f1d99e97f2bfc40c8deb8c88e7d97911d3de58332e49db50ec4b4533f07",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "01dc3c64-e387-4b5e-b838-6c2a94544477",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Lock Created",
+			"Description": "Detects creation of Teleport locks, which block users, roles, or nodes from accessing the cluster. Locks are a legitimate administrative response tool, but an unexpected lock can indicate an attacker disrupting administrator access.",
+			"Type": "saved_query",
+			"ID": "saved_query-a7274a7c-3aae-4ff4-984a-8c20eb9caef1",
+			"Hash": "4ededd28179bf42c18ebc2222092766355f50f98a9cd5181b0dd6c475dabd36c",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "7a151f89-1761-43e5-93a5-2770afa1af15",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Session Recording Accessed",
+			"Description": "Detects access to recorded Teleport sessions. Session recordings can contain credentials and sensitive command output; unexpected replay activity is worth reviewing.",
+			"Type": "saved_query",
+			"ID": "saved_query-84385dae-c7a1-4e87-9410-3af9d1bfb4a4",
+			"Hash": "d78183277929281eca86d9379a8b7e0feba1dd683bb0cde33314cfca84716027",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "b6e143bc-5f31-4d57-bfbe-812384a463fd",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Suspicious Remote Command Executed",
+			"Description": "Detects remote commands executed through Teleport that contain strings commonly associated with payload retrieval or staging (curl, wget, netcat variants, base64 decoding, marking files executable). This list is a starting point and will not catch obfuscated commands - tune the patterns to fit your environment. Covers non-interactive execution only (exec events); commands typed inside an interactive session require Enhanced Session Recording (session.command events).",
+			"Type": "saved_query",
+			"ID": "saved_query-51ad442c-cd24-4686-a525-1ba5da4aff20",
+			"Hash": "fe8de53ff784a39eabd05fed283771b37b79b0c747177818d497bf48a8fbb6e3",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "0a727ccf-b909-44f3-9709-dddaaccb5cfb",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Burst of File Transfers by User",
+			"Description": "Detects a user generating more than 50 file transfer events (scp or sftp) through Teleport in a 10 minute window, which can indicate bulk data staging or exfiltration. Note that sftp events are emitted per file operation (open, read, write, close) rather than per transfer, so counts run higher than transfer counts. Adjust the threshold to fit your environment.",
+			"Type": "saved_query",
+			"ID": "saved_query-3aca3e33-a4a9-418d-9a6e-554cfb3667eb",
+			"Hash": "51d7e9d289d8bd208573620ecf91d9b8ff864f8463bb16cd641aacdf2844e3b8",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "852dba48-182f-4938-adae-a47c9f2795ad",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Access Request Created",
+			"Description": "Detects creation of Teleport access requests, in which a user asks for elevated roles. Access requests are a legitimate workflow, but each one represents a requested privilege escalation and should be reviewed alongside its approval.",
+			"Type": "saved_query",
+			"ID": "saved_query-63a41077-06d0-4e71-a424-10a77ecc9ce6",
+			"Hash": "feb1b8bab1ef07e55bc5192745e61408c3255dd45ba545dffeffd35a8eb67743",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "a513b19b-34d6-4a3f-8ba5-c860388bf609",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Investigate User",
+			"Description": "Audit activity for a Teleport user - logins, sessions, commands, and administrative events.",
+			"Type": "template",
+			"ID": "template-bd840f46-7838-4749-be3d-a241eb240e23",
+			"Hash": "96e5482fc70bdc11efb665d7b56dca0a434ad4d2cf9d35e24774e2bbc260e0f9",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "909da95a-22f3-48d5-ac77-1012f8ecf4b4",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Investigate Server",
+			"Description": "Session activity for a server accessed through Teleport - who connected and in which sessions.",
+			"Type": "template",
+			"ID": "template-9478a7d9-72a5-4043-9e67-2e81de2a6011",
+			"Hash": "27d886d2ec63454921aef476a52bf0257f4002c6cfbe0a3375dbe52814117bd8",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "b760ccd2-f9c5-4a94-9d6d-395dfb7ee528",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Investigate IP Address",
+			"Description": "Audit activity originating from a remote client address - which users and events came from this IP?",
+			"Type": "template",
+			"ID": "template-7571c5e0-8136-48e8-b01b-d4a184198b0f",
+			"Hash": "669c449c9549d33854435ce27049e75f2a121458f8c0111b8f9dd4ed54aa2b2c",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "b043883c-e2f3-4ec8-a01d-01fa9457c9e5",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Investigate Session",
+			"Description": "All audit events for a Teleport session ID - start, joins, commands, transfers, and end.",
+			"Type": "template",
+			"ID": "template-e06954b4-0dc1-4af8-bfbb-45dc6f0b849a",
+			"Hash": "107cc0bfd71b3e452d7c7f625944c6c66d143595f63776e1236b36fb650a92a2",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "a7274a7c-3aae-4ff4-984a-8c20eb9caef1",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport Icon",
+			"Description": "icon file for kit build \"Teleport v1\"",
+			"Type": "file",
+			"ID": "file-e86781a4-1278-44da-96cb-10b0ef0bb7f6",
+			"Hash": "7a4397b180c530e1a5435d38bb81c3c812fd9a15e23f2c58b38b0a762d014b60",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "84385dae-c7a1-4e87-9410-3af9d1bfb4a4",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport Banner",
+			"Description": "banner file for kit build \"Teleport v1\"",
+			"Type": "file",
+			"ID": "file-7277d16a-c21a-4097-9580-b87b5d22f473",
+			"Hash": "1dce337817d38cd5b004da7effeeac0adef4ddc1877604c01d68410833561c6f",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "51ad442c-cd24-4686-a525-1ba5da4aff20",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport Cover",
+			"Description": "cover file for kit build \"Teleport v1\"",
+			"Type": "file",
+			"ID": "file-6b82ffae-7a63-4be9-9ad3-dc0a5ac2b924",
+			"Hash": "178caceed0f862454bb2cffa1fae3beb22423fe6d9dfdaf93f6cc16efc7bc736",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "3aca3e33-a4a9-418d-9a6e-554cfb3667eb",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Readme",
+			"Description": "Readme for the Teleport kit.",
+			"Type": "playbook",
+			"ID": "playbook-de3a63e6-f65c-4500-8fff-c66190f686e2",
+			"Hash": "e0b68f3ca5e5c1f8d39b3c0b1ba4eb88138a0ae9a2d4f1adfb4b0895924800bb",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
-			"Name": "63a41077-06d0-4e71-a424-10a77ecc9ce6",
-			"Type": 9,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "e86781a4-1278-44da-96cb-10b0ef0bb7f6",
-			"Type": 7,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "7277d16a-c21a-4097-9580-b87b5d22f473",
-			"Type": 7,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "6b82ffae-7a63-4be9-9ad3-dc0a5ac2b924",
-			"Type": 7,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "de3a63e6-f65c-4500-8fff-c66190f686e2",
-			"Type": 11,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
-		},
-		{
-			"Name": "f97d6385-ad55-4694-93ab-fc6b799bba9a",
-			"Type": 11,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Name": "Teleport - Kit Overview",
+			"Description": "Overview of the Teleport kit: data source, ingest guidance, queries, dashboards, actionables, templates, and macros.",
+			"Type": "playbook",
+			"ID": "playbook-f97d6385-ad55-4694-93ab-fc6b799bba9a",
+			"Hash": "428da2cd714075130d072ccc79057db4cebce97d8aa33d2c257896186e4a41aa",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		},
 		{
 			"Name": "teleport-audit",
-			"Type": 4,
-			"Hash": "0000000000000000000000000000000000000000000000000000000000000000"
+			"Description": "JSON field extraction for Teleport audit log events",
+			"Type": "ax",
+			"ID": "ax-cd0d66b5-8864-42e3-b994-b5b0ac912820",
+			"Hash": "b6412cc03e7d14eb558a5574260339ac556fdae488a9bc58f78743274cecc3bb",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [
+				"teleport-audit"
+			],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Spike in Failed Logins by User",
+			"Description": "Detects more than 5 failed Teleport login attempts for a single user in a 10 minute window, which can indicate password guessing or credential stuffing against the Teleport proxy. Adjust the threshold to fit your environment.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-03a1b769-5f70-4460-9d99-48763d9d6834",
+			"Hash": "db97f56a7aa8c22400181f7742db5a2b777d7e8da31a9a2971085e1099943b08",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Successful Logins from Multiple IPs",
+			"Description": "Detects a user successfully logging in to Teleport from more than 3 distinct remote IP addresses within an hour, which can indicate a compromised account or shared credentials. The addr.remote field is an ip:port pair, so the ephemeral client port is stripped before counting distinct addresses. Adjust the threshold to fit your environment.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-0f2a42b2-dad7-49f2-b7a0-28eeec606edc",
+			"Hash": "960107e9a2f8b4e401c99245d178b5076430fc7d5d8dd61b17f87992feae839e",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - User Created",
+			"Description": "Detects creation of Teleport users. An attacker with administrative access may create a user as a persistence mechanism.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-df4f8753-effa-4b15-a2d8-53484fe420a8",
+			"Hash": "89a7c0e62e05e69b08612d5605a8147b11de8da5bfa052098b64d57e83956f62",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - User Deleted",
+			"Description": "Detects deletion of Teleport users. Attackers may delete accounts to remove access or cover their tracks.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-2647f7b5-4ea3-49ea-85c1-b5e190786cc6",
+			"Hash": "4681fc4bbf3e6af8581093ed1a37102b6622f8aeac1e81a2bb14cbd9dc4660b2",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Role Created, Modified, or Deleted",
+			"Description": "Detects creation, modification, or deletion of Teleport roles. Role changes alter what users can access and are a common privilege escalation path.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-64c0551e-4a47-46a6-9ec3-d8d53c9dc79c",
+			"Hash": "f89bc9af51ca123fb3d29431f542385ffdf23e1855e6c566b3c9fe609b98386b",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Join Token Created",
+			"Description": "Detects creation of Teleport join tokens. A join token allows new nodes, proxies, or other services to register with the cluster; an unexpected token can allow an attacker to add a rogue node.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-8da5da8e-047c-47d2-9d37-a5d96169e153",
+			"Hash": "5889b47f2ec82eb3e6082f72c4d4de353ea4352d265a688128fdcdf1ba89897f",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Lock Created",
+			"Description": "Detects creation of Teleport locks, which block users, roles, or nodes from accessing the cluster. Locks are a legitimate administrative response tool, but an unexpected lock can indicate an attacker disrupting administrator access.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-6dfae230-a35a-4528-b43d-55f4faa344ef",
+			"Hash": "67908add0fc56f914837c9e33cf07d8bd1d0d582e4d8b14c9e4353142c2ca6fb",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Session Recording Accessed",
+			"Description": "Detects access to recorded Teleport sessions. Session recordings can contain credentials and sensitive command output; unexpected replay activity is worth reviewing.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-37e8a15c-0653-4fd4-bc73-caab2de222b4",
+			"Hash": "2c9c32d42607dc2bc8ca7524ec5eb83f979dc6e2723f30144cc8741d5b799654",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Suspicious Remote Command Executed",
+			"Description": "Detects remote commands executed through Teleport that contain strings commonly associated with payload retrieval or staging (curl, wget, netcat variants, base64 decoding, marking files executable). This list is a starting point and will not catch obfuscated commands - tune the patterns to fit your environment. Covers non-interactive execution only (exec events); commands typed inside an interactive session require Enhanced Session Recording (session.command events).",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-aa2ad0fc-748c-41e6-973d-b50e4c981521",
+			"Hash": "14c42eedb3128eaa921d71feb42398b39c8ee4847bdb70cb789abef9bcdc1c33",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Burst of File Transfers by User",
+			"Description": "Detects a user generating more than 50 file transfer events (scp or sftp) through Teleport in a 10 minute window, which can indicate bulk data staging or exfiltration. Note that sftp events are emitted per file operation (open, read, write, close) rather than per transfer, so counts run higher than transfer counts. Adjust the threshold to fit your environment.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-0c6aa87a-2d97-4fb8-b9e6-b887d89029bc",
+			"Hash": "a728299c2379ccccf565c9b2cfdf96f6753ebc91f5f607a44268c064854a70c2",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Access Request Created",
+			"Description": "Detects creation of Teleport access requests, in which a user asks for elevated roles. Access requests are a legitimate workflow, but each one represents a requested privilege escalation and should be reviewed alongside its approval.",
+			"Type": "scheduled_search",
+			"ID": "scheduled_search-d5e59cea-e664-474b-b2c8-d65156e1da41",
+			"Hash": "9607fbe8f7175edd228c1f2f2b42d62de69c461327ecd0402a8202cd4c1bd9da",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Audit Overview",
+			"Description": "High-level view of Teleport audit activity: event volume over time by type, event type distribution, top users, top servers, and recent audit events.",
+			"Type": "dashboard",
+			"ID": "dashboard-ee2c7ea2-506f-4817-ae87-f138b572a6d2",
+			"Hash": "cfa8d62edb2107f5d208fbc9ca19a799f63304d08f7acdfa2e3a1b4c5986cf01",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Sessions \u0026 Activity",
+			"Description": "Session-level view of Teleport activity: session starts over time, remote commands, file transfers, and session recording access.",
+			"Type": "dashboard",
+			"ID": "dashboard-c48726dc-9aa9-416b-bd77-f8c9caa1432f",
+			"Hash": "14bdbaf01c05aa070070bddfcec56a8a4ca95a671bf03a967c88c1c77f8a577a",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Security",
+			"Description": "Security-focused view of Teleport activity: login results over time, failed logins, role changes, suspicious commands, and join token creation.",
+			"Type": "dashboard",
+			"ID": "dashboard-fbb4f5c3-d955-42b6-a4d3-dddc9621b477",
+			"Hash": "01206cb6f9f08c7f3ca590fefdde5aedc73fd5f26a4ad953c3813533d7806217",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Investigate IP Address",
+			"Description": "Investigate Teleport audit activity for an IP address that appears in search results.",
+			"Type": "actionable",
+			"ID": "actionable-9059e0b1-3414-4880-82cc-36d3c863792f",
+			"Hash": "f1b3938d85809e2f0864ac7d27f4f88909921b11ad3d5e0e061f25dbbaa7afe0",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
+		},
+		{
+			"Name": "Teleport - Investigate Session",
+			"Description": "Investigate all Teleport audit events for a session ID that appears in search results.",
+			"Type": "actionable",
+			"ID": "actionable-ff53ea90-15f6-4468-9d4b-e0c2c397c2a1",
+			"Hash": "f3df2dfa13d6f8adb8640542b1f0359d83224b2b3ad19d2da1072ae3e58b2345",
+			"DefaultDeploymentRules": {
+				"Disabled": false,
+				"RunImmediately": false
+			},
+			"Tags": [],
+			"LicenseText": "",
+			"Module": "",
+			"Size": 0,
+			"ContentType": "",
+			"Expansion": "",
+			"Schedule": "",
+			"Duration": 0,
+			"Search": null
 		}
 	],
 	"Dependencies": null,
@@ -270,8 +1007,8 @@
 			"MacroName": "TELEPORT_AUDIT",
 			"Description": "Configuration Macro: Tag for Teleport audit logs",
 			"DefaultValue": "teleport-audit",
-			"Value": "",
 			"Type": "TAG",
+			"Value": "",
 			"InstalledByID": ""
 		}
 	]

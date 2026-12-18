@@ -1,0 +1,15 @@
+{
+	"ID": "saved_query-3aca3e33-a4a9-418d-9a6e-554cfb3667eb",
+	"Name": "Teleport - Burst of File Transfers by User",
+	"Description": "Detects a user generating more than 50 file transfer events (scp or sftp) through Teleport in a 10 minute window, which can indicate bulk data staging or exfiltration. Note that sftp events are emitted per file operation (open, read, write, close) rather than per transfer, so counts run higher than transfer counts. Adjust the threshold to fit your environment.",
+	"Labels": [
+		"T1048",
+		"audit",
+		"collection",
+		"detection",
+		"exfiltration",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

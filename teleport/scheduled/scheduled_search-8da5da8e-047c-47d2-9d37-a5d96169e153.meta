@@ -1,0 +1,18 @@
+{
+	"Name": "Teleport - Join Token Created",
+	"Description": "Detects creation of Teleport join tokens. A join token allows new nodes, proxies, or other services to register with the cluster; an unexpected token can allow an attacker to add a rogue node.",
+	"Labels": [
+		"T1098.001",
+		"audit",
+		"detection",
+		"persistence",
+		"teleport"
+	],
+	"Schedule": "35 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-b043883c-e2f3-4ec8-a01d-01fa9457c9e5"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-8da5da8e-047c-47d2-9d37-a5d96169e153"
+}

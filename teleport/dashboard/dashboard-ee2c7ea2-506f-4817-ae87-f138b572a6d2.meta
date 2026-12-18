@@ -1,0 +1,136 @@
+{
+	"ID": "dashboard-ee2c7ea2-506f-4817-ae87-f138b572a6d2",
+	"Name": "Teleport - Audit Overview",
+	"Description": "High-level view of Teleport audit activity: event volume over time by type, event type distribution, top users, top servers, and recent audit events.",
+	"Grid": {},
+	"LinkZooming": false,
+	"LiveUpdate": {
+		"Enabled": false,
+		"Interval": 0
+	},
+	"Searches": {
+		"0": {
+			"Name": "Teleport - Audit Events Over Time [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-7aaace86-543d-498f-bb23-c0c8910939cf"
+			}
+		},
+		"1": {
+			"Name": "Teleport - Events by Type [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-73a60129-4414-40d7-9662-1aaac1d48649"
+			}
+		},
+		"2": {
+			"Name": "Teleport - Top Users by Activity [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-ffd0b491-1aca-4321-b8a8-d2741ce3a1ec"
+			}
+		},
+		"3": {
+			"Name": "Teleport - Top Servers by Session Count [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-53a8a3a8-6159-40e8-8f10-17ada0ca1db6"
+			}
+		},
+		"4": {
+			"Name": "Teleport - Recent Audit Events",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-b6e143bc-5f31-4d57-bfbe-812384a463fd"
+			}
+		}
+	},
+	"Tiles": {
+		"0": {
+			"Name": "Audit Events Over Time",
+			"SearchKey": "0",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/line",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"1": {
+			"Name": "Events by Type",
+			"SearchKey": "1",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 4,
+				"Y": 3
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/donut",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"2": {
+			"Name": "Top Users",
+			"SearchKey": "2",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 4,
+				"X": 4,
+				"Y": 3
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/timeSeriesBar",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"3": {
+			"Name": "Top Servers by Sessions",
+			"SearchKey": "3",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 4,
+				"X": 8,
+				"Y": 3
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/timeSeriesBar",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"4": {
+			"Name": "Recent Audit Events",
+			"SearchKey": "4",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 4,
+				"Width": 12,
+				"Y": 6
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		}
+	},
+	"Timeframe": {
+		"Kind": "range",
+		"Start": "NOW-24h",
+		"End": "NOW",
+		"Timezone": null
+	},
+	"Labels": [
+		"audit",
+		"teleport"
+	]
+}

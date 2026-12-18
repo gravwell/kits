@@ -1,0 +1,14 @@
+{
+	"ID": "saved_query-84385dae-c7a1-4e87-9410-3af9d1bfb4a4",
+	"Name": "Teleport - Session Recording Accessed",
+	"Description": "Detects access to recorded Teleport sessions. Session recordings can contain credentials and sensitive command output; unexpected replay activity is worth reviewing.",
+	"Labels": [
+		"T1005",
+		"audit",
+		"collection",
+		"detection",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

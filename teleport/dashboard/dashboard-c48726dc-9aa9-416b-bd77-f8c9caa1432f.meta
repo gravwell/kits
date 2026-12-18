@@ -1,0 +1,112 @@
+{
+	"ID": "dashboard-c48726dc-9aa9-416b-bd77-f8c9caa1432f",
+	"Name": "Teleport - Sessions \u0026 Activity",
+	"Description": "Session-level view of Teleport activity: session starts over time, remote commands, file transfers, and session recording access.",
+	"Grid": {},
+	"LinkZooming": false,
+	"LiveUpdate": {
+		"Enabled": false,
+		"Interval": 0
+	},
+	"Searches": {
+		"0": {
+			"Name": "Teleport - Session Starts Over Time [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-e673b0a7-bd29-4fea-9237-e0e2db538930"
+			}
+		},
+		"1": {
+			"Name": "Teleport - Recent Remote Commands",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-01dc3c64-e387-4b5e-b838-6c2a94544477"
+			}
+		},
+		"2": {
+			"Name": "Teleport - Recent File Transfers",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-7a151f89-1761-43e5-93a5-2770afa1af15"
+			}
+		},
+		"3": {
+			"Name": "Teleport - Session Recording Accessed",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-84385dae-c7a1-4e87-9410-3af9d1bfb4a4"
+			}
+		}
+	},
+	"Tiles": {
+		"0": {
+			"Name": "Session Starts Over Time",
+			"SearchKey": "0",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/line",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"1": {
+			"Name": "Recent Remote Commands",
+			"SearchKey": "1",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 3
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"2": {
+			"Name": "Recent File Transfers",
+			"SearchKey": "2",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 6
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"3": {
+			"Name": "Session Recording Access",
+			"SearchKey": "3",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 9
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		}
+	},
+	"Timeframe": {
+		"Kind": "range",
+		"Start": "NOW-24h",
+		"End": "NOW",
+		"Timezone": null
+	},
+	"Labels": [
+		"audit",
+		"teleport"
+	]
+}

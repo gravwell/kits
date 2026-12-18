@@ -1,0 +1,13 @@
+{
+	"ID": "saved_query-53a8a3a8-6159-40e8-8f10-17ada0ca1db6",
+	"Name": "Teleport - Top Servers by Session Count [Chart]",
+	"Description": "Servers with the most Teleport sessions started against them.",
+	"Labels": [
+		"audit",
+		"session",
+		"stats",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

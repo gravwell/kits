@@ -1,0 +1,12 @@
+{
+	"ID": "ax-cd0d66b5-8864-42e3-b994-b5b0ac912820",
+	"Name": "teleport-audit",
+	"Description": "JSON field extraction for Teleport audit log events",
+	"Labels": [
+		"teleport"
+	],
+	"Module": "json",
+	"Tags": [
+		"teleport-audit"
+	]
+}

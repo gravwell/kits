@@ -1,0 +1,19 @@
+{
+	"Name": "Teleport - Successful Logins from Multiple IPs",
+	"Description": "Detects a user successfully logging in to Teleport from more than 3 distinct remote IP addresses within an hour, which can indicate a compromised account or shared credentials. The addr.remote field is an ip:port pair, so the ephemeral client port is stripped before counting distinct addresses. Adjust the threshold to fit your environment.",
+	"Labels": [
+		"T1078",
+		"audit",
+		"detection",
+		"initial-access",
+		"persistence",
+		"teleport"
+	],
+	"Schedule": "7 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-852dba48-182f-4938-adae-a47c9f2795ad"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-0f2a42b2-dad7-49f2-b7a0-28eeec606edc"
+}
