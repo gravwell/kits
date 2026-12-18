@@ -1,0 +1,18 @@
+{
+	"Name": "Teleport - Suspicious Remote Command Executed",
+	"Description": "Detects remote commands executed through Teleport that contain strings commonly associated with payload retrieval or staging (curl, wget, netcat variants, base64 decoding, marking files executable). This list is a starting point and will not catch obfuscated commands - tune the patterns to fit your environment. Covers non-interactive execution only (exec events); commands typed inside an interactive session require Enhanced Session Recording (session.command events).",
+	"Labels": [
+		"T1059",
+		"audit",
+		"detection",
+		"execution",
+		"teleport"
+	],
+	"Schedule": "56 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-51ad442c-cd24-4686-a525-1ba5da4aff20"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-aa2ad0fc-748c-41e6-973d-b50e4c981521"
+}

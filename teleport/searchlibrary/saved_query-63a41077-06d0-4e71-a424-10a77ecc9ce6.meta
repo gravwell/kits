@@ -1,0 +1,14 @@
+{
+	"ID": "saved_query-63a41077-06d0-4e71-a424-10a77ecc9ce6",
+	"Name": "Teleport - Access Request Created",
+	"Description": "Detects creation of Teleport access requests, in which a user asks for elevated roles. Access requests are a legitimate workflow, but each one represents a requested privilege escalation and should be reviewed alongside its approval.",
+	"Labels": [
+		"T1078",
+		"audit",
+		"detection",
+		"privilege-escalation",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

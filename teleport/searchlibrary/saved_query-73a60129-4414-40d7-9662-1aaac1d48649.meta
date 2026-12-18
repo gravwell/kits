@@ -1,0 +1,12 @@
+{
+	"ID": "saved_query-73a60129-4414-40d7-9662-1aaac1d48649",
+	"Name": "Teleport - Events by Type [Chart]",
+	"Description": "Distribution of Teleport audit events by event type.",
+	"Labels": [
+		"audit",
+		"stats",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

@@ -1,0 +1,39 @@
+{
+	"ID": "actionable-9059e0b1-3414-4880-82cc-36d3c863792f",
+	"Name": "Teleport - Investigate IP Address",
+	"Description": "Investigate Teleport audit activity for an IP address that appears in search results.",
+	"Data": {
+		"MenuLabel": "Teleport - IP Address",
+		"Actions": [
+			{
+				"Type": "template",
+				"Name": "Teleport - IP Audit Activity",
+				"Description": "Review Teleport audit activity from this IP address",
+				"TemplateID": "template-7571c5e0-8136-48e8-b01b-d4a184198b0f",
+				"Variable": "%%ip_address%%",
+				"Start": {
+					"Type": "string",
+					"Placeholder": ""
+				},
+				"End": {
+					"Type": "string",
+					"Placeholder": ""
+				}
+			}
+		],
+		"Triggers": [
+			{
+				"Pattern": "/\\b(?:[0-9]{1,3}\\.){3}[0-9]{1,3}\\b/g",
+				"ActivatesOn": "always",
+				"Disabled": false
+			}
+		]
+	},
+	"Disabled": false,
+	"Labels": [
+		"audit",
+		"investigation",
+		"ip",
+		"teleport"
+	]
+}

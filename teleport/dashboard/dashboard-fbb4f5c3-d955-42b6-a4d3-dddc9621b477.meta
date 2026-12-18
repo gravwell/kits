@@ -1,0 +1,134 @@
+{
+	"ID": "dashboard-fbb4f5c3-d955-42b6-a4d3-dddc9621b477",
+	"Name": "Teleport - Security",
+	"Description": "Security-focused view of Teleport activity: login results over time, failed logins, role changes, suspicious commands, and join token creation.",
+	"Grid": {},
+	"LinkZooming": false,
+	"LiveUpdate": {
+		"Enabled": false,
+		"Interval": 0
+	},
+	"Searches": {
+		"0": {
+			"Name": "Teleport - Logins Over Time by Result [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-b38fc925-4007-44a5-b08a-3f89c8db3cae"
+			}
+		},
+		"1": {
+			"Name": "Teleport - Failed Logins Over Time [Chart]",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-e7b15b08-ee17-41cb-b75a-1fd659aea60b"
+			}
+		},
+		"2": {
+			"Name": "Teleport - Role Created, Modified, or Deleted",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-b760ccd2-f9c5-4a94-9d6d-395dfb7ee528"
+			}
+		},
+		"3": {
+			"Name": "Teleport - Suspicious Remote Command Executed",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-51ad442c-cd24-4686-a525-1ba5da4aff20"
+			}
+		},
+		"4": {
+			"Name": "Teleport - Join Token Created",
+			"Reference": {
+				"Kind": "saved_query",
+				"ID": "saved_query-b043883c-e2f3-4ec8-a01d-01fa9457c9e5"
+			}
+		}
+	},
+	"Tiles": {
+		"0": {
+			"Name": "Logins by Result",
+			"SearchKey": "0",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 6
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/line",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"1": {
+			"Name": "Failed Logins Over Time",
+			"SearchKey": "1",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 6,
+				"X": 6
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/echarts/line",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"2": {
+			"Name": "Role Changes",
+			"SearchKey": "2",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 3
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"3": {
+			"Name": "Suspicious Commands",
+			"SearchKey": "3",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 6
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		},
+		"4": {
+			"Name": "Join Tokens Created",
+			"SearchKey": "4",
+			"ShowZoom": false,
+			"TileConfig": {
+				"Height": 3,
+				"Width": 12,
+				"Y": 9
+			},
+			"VisualizerOptions": {
+				"Visualizer": "gravwell/ag-grid/table",
+				"Channels": {},
+				"Options": {}
+			}
+		}
+	},
+	"Timeframe": {
+		"Kind": "range",
+		"Start": "NOW-7d",
+		"End": "NOW",
+		"Timezone": null
+	},
+	"Labels": [
+		"audit",
+		"teleport"
+	]
+}

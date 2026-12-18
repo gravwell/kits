@@ -1,0 +1,18 @@
+{
+	"Name": "Teleport - Session Recording Accessed",
+	"Description": "Detects access to recorded Teleport sessions. Session recordings can contain credentials and sensitive command output; unexpected replay activity is worth reviewing.",
+	"Labels": [
+		"T1005",
+		"audit",
+		"collection",
+		"detection",
+		"teleport"
+	],
+	"Schedule": "49 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-84385dae-c7a1-4e87-9410-3af9d1bfb4a4"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-37e8a15c-0653-4fd4-bc73-caab2de222b4"
+}

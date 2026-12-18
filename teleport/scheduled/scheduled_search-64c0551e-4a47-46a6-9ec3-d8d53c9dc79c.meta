@@ -1,0 +1,19 @@
+{
+	"Name": "Teleport - Role Created, Modified, or Deleted",
+	"Description": "Detects creation, modification, or deletion of Teleport roles. Role changes alter what users can access and are a common privilege escalation path.",
+	"Labels": [
+		"T1098",
+		"audit",
+		"detection",
+		"persistence",
+		"privilege-escalation",
+		"teleport"
+	],
+	"Schedule": "28 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-b760ccd2-f9c5-4a94-9d6d-395dfb7ee528"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-64c0551e-4a47-46a6-9ec3-d8d53c9dc79c"
+}

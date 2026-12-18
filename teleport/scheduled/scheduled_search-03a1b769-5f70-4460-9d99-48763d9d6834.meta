@@ -1,0 +1,18 @@
+{
+	"Name": "Teleport - Spike in Failed Logins by User",
+	"Description": "Detects more than 5 failed Teleport login attempts for a single user in a 10 minute window, which can indicate password guessing or credential stuffing against the Teleport proxy. Adjust the threshold to fit your environment.",
+	"Labels": [
+		"T1110",
+		"audit",
+		"credential-access",
+		"detection",
+		"teleport"
+	],
+	"Schedule": "0 * * * *",
+	"Search": {
+		"Kind": "saved_query",
+		"ID": "saved_query-0a727ccf-b909-44f3-9709-dddaaccb5cfb"
+	},
+	"Duration": -7200,
+	"ID": "scheduled_search-03a1b769-5f70-4460-9d99-48763d9d6834"
+}

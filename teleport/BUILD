@@ -4,7 +4,7 @@
 #
 # To build the kit you will need the Gravwell kitctl command
 # If you have a functioning Go build environment execute the following command:
-#	go install github.com/gravwell/gravwell/v3/kitctl
+#	go install github.com/gravwell/gravwell/v4/kitctl
 #
 #
 # Then "pack" the kit into a kit file by executing the "pack" kitctl command

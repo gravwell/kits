@@ -1,0 +1,22 @@
+{
+	"ID": "template-bd840f46-7838-4749-be3d-a241eb240e23",
+	"Name": "Teleport - Investigate User",
+	"Description": "Audit activity for a Teleport user - logins, sessions, commands, and administrative events.",
+	"Query": "",
+	"Variables": [
+		{
+			"Name": "%%user%%",
+			"Label": "Teleport User",
+			"Description": "",
+			"Required": true,
+			"DefaultValue": "",
+			"PreviewValue": "alice"
+		}
+	],
+	"Labels": [
+		"audit",
+		"investigation",
+		"teleport",
+		"user"
+	]
+}

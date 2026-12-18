@@ -1,0 +1,12 @@
+{
+	"ID": "saved_query-b6e143bc-5f31-4d57-bfbe-812384a463fd",
+	"Name": "Teleport - Recent Audit Events",
+	"Description": "Table of recent Teleport audit events: event type and code, the Teleport user and OS login involved, and the remote client address.",
+	"Labels": [
+		"audit",
+		"stats",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

@@ -1,0 +1,14 @@
+{
+	"ID": "saved_query-909da95a-22f3-48d5-ac77-1012f8ecf4b4",
+	"Name": "Teleport - User Deleted",
+	"Description": "Detects deletion of Teleport users. Attackers may delete accounts to remove access or cover their tracks.",
+	"Labels": [
+		"T1531",
+		"audit",
+		"detection",
+		"impact",
+		"teleport"
+	],
+	"Query": "",
+	"SuggestedTimeframe": null
+}

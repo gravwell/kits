@@ -1,0 +1,39 @@
+{
+	"ID": "actionable-ff53ea90-15f6-4468-9d4b-e0c2c397c2a1",
+	"Name": "Teleport - Investigate Session",
+	"Description": "Investigate all Teleport audit events for a session ID that appears in search results.",
+	"Data": {
+		"MenuLabel": "Teleport - Session",
+		"Actions": [
+			{
+				"Type": "template",
+				"Name": "Teleport - Session Timeline",
+				"Description": "Review all audit events for this Teleport session",
+				"TemplateID": "template-e06954b4-0dc1-4af8-bfbb-45dc6f0b849a",
+				"Variable": "%%session_id%%",
+				"Start": {
+					"Type": "string",
+					"Placeholder": ""
+				},
+				"End": {
+					"Type": "string",
+					"Placeholder": ""
+				}
+			}
+		],
+		"Triggers": [
+			{
+				"Pattern": "/\\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\\b/g",
+				"ActivatesOn": "always",
+				"Disabled": false
+			}
+		]
+	},
+	"Disabled": false,
+	"Labels": [
+		"audit",
+		"investigation",
+		"session",
+		"teleport"
+	]
+}
